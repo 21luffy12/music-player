@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/dec311f7b4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="music-player">
+            <nav>
+                <div class="circle">
+                    <li class="fa-solid fa-angle-left"></li>
+                </div>
+                <div class="circle">
+                    <li class="fa-solid fa-bars"></li>
+                </div>
+            </nav>
+
+            <img src="https://i.pinimg.com/736x/3c/16/2e/3c162e5439a2f030f77bc7509232070b.jpg" class="song-img">
+            <h1>Blinding Light</h1>
+            <p>The Weeknd</p>
+
+            <audio id ="song">
+                <source src="The Weeknd - Blinding Lights.mp3" type="audio/mpeg">
+            </audio>
+            <input type="range" value="0" id="progress">
+            <div class="controls">
+                <div><i class="fa-solid fa-backward"></i></div>
+                <div onclick="playpause()"><i class="fa-solid fa-play" id="ctrlicon"></i></div>
+                <div><i class="fa-solid fa-forward"></i></div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
